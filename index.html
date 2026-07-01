@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>작가 브랜딩 마스터 클래스 | 2주 책 쓰기로 완성하는 퍼스널 브랜드</title>
+    <meta name="description" content="책 쓰기를 통한 퍼스널 브랜드 가치 극대화 및 수강생 전환 최적화. 베스트셀러 작가이자 마스터의 2주 초고 완성 기법 전수.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Local Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Sticky Urgency Bar -->
+    <div class="sticky-urgency-bar">
+        <div class="urgency-container">
+            <span class="urgency-badge">얼리버드 혜택 마감 임박</span>
+            <p class="urgency-text">인생 2막을 위한 책 쓰기 60% 특별 할인 마감까지 <strong id="countdown-bar">00일 00:00:00</strong> 남았습니다!</p>
+            <a href="#apply" class="urgency-btn">지금 신청하기</a>
+        </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">AUTHOR</span> BRANDING
+            </a>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#interactive-tools" class="nav-link">Interactive Tools</a>
+                <a href="#curriculum" class="nav-link">Curriculum</a>
+                <a href="#author" class="nav-link">Mentor</a>
+                <a href="#reviews" class="nav-link">Portfolio</a>
+                <a href="#apply" class="apply-nav-btn">수강 신청</a>
+            </nav>
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="메뉴 열기">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-bg-glow"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-tag">PREMIUM MASTERCLASS</span>
+                    <h1 class="hero-title">독자에서 작가로,<br>나만의 <span class="text-gold">디지털 가문</span>을 세우다</h1>
+                    <p class="hero-description">
+                        단순한 글쓰기를 넘어 인생 2막을 준비하는 4050 전문가를 위한 퍼스널 브랜딩 전략. 
+                        수많은 베스트셀러 출간 노하우로 설계된 <strong>2주 초고 완성 솔루션</strong>을 통해 당신의 전문성을 강력한 권위로 전환하세요.
+                    </p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-num">9.8<span class="stat-small">/10</span></span>
+                            <span class="stat-label">수강만족 평점</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">100%</span>
+                            <span class="stat-label">출간 완료율</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">40%+</span>
+                            <span class="stat-label">신규 강의/사업 수주율 향상</span>
+                        </div>
+                    </div>
+                    <div class="hero-actions">
+                        <a href="#apply" class="btn btn-gold"><i class="fa-solid fa-arrow-pointer"></i> 마스터 클래스 신청</a>
+                        <a href="#" class="btn btn-outline" id="free-pdf-btn"><i class="fa-solid fa-download"></i> 무료 가이드북 PDF 받기</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="book-mockup-wrapper">
+                        <div class="book-card">
+                            <div class="book-cover">
+                                <div class="book-header">
+                                    <span>DIGITAL PRESENCE STRATEGY</span>
+                                </div>
+                                <div class="book-title-area">
+                                    <h2>PERSONAL<br>BRANDING<br><span class="title-gold">MASTERBOOK</span></h2>
+                                    <p class="book-subtitle">당신의 이름 석 자를 브랜드로 만드는 기적의 2주 책 쓰기 솔루션</p>
+                                </div>
+                                <div class="book-footer">
+                                    <span>BRANDING STRATEGY ACADEMY</span>
+                                </div>
+                                <div class="book-gold-seal">
+                                    <i class="fa-solid fa-award"></i>
+                                    <span>BEST</span>
+                                </div>
+                            </div>
+                            <div class="book-spine"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>SCROLL DOWN</span>
+                <i class="fa-solid fa-chevron-down"></i>
+            </div>
+        </section>
+
+        <!-- Project Background Concept (Why a Book?) -->
+        <section class="concept-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">PROJECT BACKGROUND</span>
+                    <h2 class="section-title">왜 1인 브랜드 시대의 핵심은 <span class="text-gold">'책'</span>인가?</h2>
+                    <p class="section-subtitle">디지털 세상에서 당신의 권위와 신뢰를 가장 확실하게 증명하는 베이스캠프</p>
+                </div>
+                <div class="concept-grid">
+                    <div class="concept-image-block">
+                        <div class="image-overlay-glow"></div>
+                        <div class="svg-placeholder-workspace">
+                            <!-- Premium Workspace Illustration using SVG -->
+                            <svg viewBox="0 0 800 600" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="officeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#0a1931" />
+                                        <stop offset="100%" stop-color="#1b263b" />
+                                    </linearGradient>
+                                    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#d4af37" />
+                                        <stop offset="100%" stop-color="#aa7c11" />
+                                    </linearGradient>
+                                </defs>
+                                <rect width="100%" height="100%" fill="url(#officeGrad)" rx="20"/>
+                                <!-- Desk Grid / Shelf lines -->
+                                <line x1="50" y1="200" x2="750" y2="200" stroke="#415a77" stroke-width="2" opacity="0.3"/>
+                                <line x1="50" y1="400" x2="750" y2="400" stroke="#415a77" stroke-width="2" opacity="0.3"/>
+                                <!-- Warm desk lamp light -->
+                                <path d="M 600,100 L 500,450 L 700,450 Z" fill="#ffd700" opacity="0.05"/>
+                                <!-- Laptop -->
+                                <rect x="300" y="320" width="200" height="120" rx="5" fill="#415a77"/>
+                                <rect x="310" y="330" width="180" height="100" fill="#0d1b2a"/>
+                                <path d="M 280,440 L 520,440 L 510,450 L 290,450 Z" fill="#778da9"/>
+                                <!-- Glowing Screen content (code/charts) -->
+                                <circle cx="360" cy="380" r="20" fill="url(#goldGrad)" opacity="0.8"/>
+                                <rect x="400" y="350" width="70" height="6" fill="#e0a96d" rx="3"/>
+                                <rect x="400" y="365" width="50" height="6" fill="#e0a96d" rx="3"/>
+                                <rect x="400" y="380" width="60" height="6" fill="#e0a96d" rx="3"/>
+                                <!-- Books Stack on the desk -->
+                                <rect x="120" y="380" width="100" height="20" fill="#c5a880" rx="3"/>
+                                <rect x="110" y="400" width="120" height="20" fill="#415a77" rx="3"/>
+                                <rect x="100" y="420" width="140" height="20" fill="#0d1b2a" stroke="#e0a96d" stroke-width="1" rx="3"/>
+                                <!-- Shelf items -->
+                                <g transform="translate(150, 100)">
+                                    <!-- Books standing -->
+                                    <rect x="0" y="30" width="20" height="70" fill="#e0a96d"/>
+                                    <rect x="23" y="20" width="18" height="80" fill="#415a77"/>
+                                    <rect x="44" y="40" width="22" height="60" fill="#c5a880"/>
+                                    <rect x="69" y="35" width="16" height="65" fill="#0a1931" stroke="#e0a96d" stroke-width="1"/>
+                                </g>
+                                <g transform="translate(550, 120)">
+                                    <!-- Decorative Vase & plant -->
+                                    <path d="M 30,80 Q 20,40 30,20 Q 40,20 50,20 Q 60,40 50,80 Z" fill="#e0a96d" opacity="0.8"/>
+                                    <path d="M 40,20 Q 10,0 20,-20 M 40,20 Q 40,-10 60,-25 M 40,20 Q 70,5 80,-10" stroke="#52b788" stroke-width="3" fill="none"/>
+                                </g>
+                                <!-- Trophy / Award -->
+                                <path d="M 400,100 L 420,100 L 415,130 L 405,130 Z" fill="url(#goldGrad)"/>
+                                <circle cx="410" cy="90" r="15" fill="url(#goldGrad)"/>
+                                <rect x="390" y="130" width="40" height="10" fill="#415a77" rx="2"/>
+                                <!-- Text annotation overlay -->
+                                <text x="400" y="520" text-anchor="middle" fill="#e0a96d" font-family="'Noto Sans KR', sans-serif" font-size="20" font-weight="bold" letter-spacing="1">AUTHOR'S CREATIVE BASECAMP</text>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="concept-content-block">
+                        <div class="concept-card">
+                            <div class="card-icon"><i class="fa-solid fa-fingerprint"></i></div>
+                            <h3>1인 브랜드 시대 최고의 명함</h3>
+                            <p>단순한 이력서나 포트폴리오보다 책 한 권이 주는 무게감이 다릅니다. 책은 당신이 해당 분야의 ‘대체 불가능한 전문가’임을 가장 권위 있게 증명하는 정체성입니다.</p>
+                        </div>
+                        <div class="concept-card">
+                            <div class="card-icon"><i class="fa-solid fa-briefcase"></i></div>
+                            <h3>비즈니스 가치의 극대화</h3>
+                            <p>책 출간 이후 강연료 상승, 컨설팅 단가 인상, 비즈니스 파트너십 구축 등 당신의 몸값과 기회가 퀀텀 점프를 맞이하게 됩니다.</p>
+                        </div>
+                        <div class="concept-card">
+                            <div class="card-icon"><i class="fa-solid fa-globe"></i></div>
+                            <h3>지속 가능한 디지털 베이스캠프</h3>
+                            <p>오프라인 도서의 신뢰를 웹 기반의 퍼스널 브랜딩 사이트로 확장함으로써, 연중무휴로 작동하는 고부가가치 비즈니스 파이프라인을 구축할 수 있습니다.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Tools Section (Why 2-Weeks possible?) -->
+        <section id="interactive-tools" class="interactive-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">INTERACTIVE EXPERIENCE</span>
+                    <h2 class="section-title">2주 만에 책 쓰기, <span class="text-gold">어떻게 가능할까요?</span></h2>
+                    <p class="section-subtitle">마스터 클래스만의 초고 설계 솔루션을 웹에서 미리 시뮬레이션해 보세요</p>
+                </div>
+
+                <div class="interactive-wrapper">
+                    <!-- Tabs Navigation -->
+                    <div class="tools-tab-nav">
+                        <button class="tab-btn active" data-tab="tab-planner">
+                            <i class="fa-solid fa-pen-nib"></i>
+                            <span>1문장 기획기</span>
+                        </button>
+                        <button class="tab-btn" data-tab="tab-toc">
+                            <i class="fa-solid fa-list-ol"></i>
+                            <span>목차 구성기</span>
+                        </button>
+                        <button class="tab-btn" data-tab="tab-pitch">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span>출판사 투고 메일기</span>
+                        </button>
+                    </div>
+
+                    <!-- Tab Contents -->
+                    <div class="tools-tab-content">
+                        <!-- Tab 1: 1-Sentence Planner -->
+                        <div class="tab-pane active" id="tab-planner">
+                            <div class="tool-layout">
+                                <div class="tool-inputs">
+                                    <h3>책의 뼈대를 세우는 '1문장 기획법'</h3>
+                                    <p class="tool-desc">책을 쓰기 전, 핵심 메시지가 명확해야 원고가 엇나가지 않습니다. 아래 값을 채워보세요.</p>
+                                    <div class="form-group">
+                                        <label for="input-target">1. 누구를 위한 책인가요? (타깃 독자)</label>
+                                        <input type="text" id="input-target" placeholder="예: 인생 2막을 준비하는 4050 직장인">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="input-pain">2. 독자의 가장 큰 아픔은 무엇인가요? (핵심 통증)</label>
+                                        <input type="text" id="input-pain" placeholder="예: 은퇴 후 경제적 자립과 정체성 부재">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="input-solution">3. 어떤 솔루션을 제안하나요? (핵심 방법론)</label>
+                                        <input type="text" id="input-solution" placeholder="예: 2주 만에 자신의 전문성으로 책을 출간하는 전략">
+                                    </div>
+                                </div>
+                                <div class="tool-output">
+                                    <div class="output-card">
+                                        <div class="output-header">
+                                            <span>CONCEPT PREVIEW</span>
+                                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                                        </div>
+                                        <div class="output-body" id="planner-result">
+                                            <p class="placeholder-text">모든 항목을 입력하시면 프리미엄 책 기획서 1문장이 완성됩니다.</p>
+                                        </div>
+                                        <button class="copy-btn" id="copy-planner" disabled>
+                                            <i class="fa-regular fa-copy"></i> 기획 복사하기
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tab 2: TOC Builder -->
+                        <div class="tab-pane" id="tab-toc">
+                            <div class="tool-layout">
+                                <div class="tool-inputs">
+                                    <h3>표준 브랜딩 목차 가이드 (5장 구성)</h3>
+                                    <p class="tool-desc">전문가로 나를 브랜딩하기 위한 이상적인 장별 프레임워크입니다. 나만의 세부 제목을 덧붙여 보세요.</p>
+                                    
+                                    <div class="toc-interactive-list">
+                                        <div class="toc-step-item">
+                                            <span class="step-num">1장</span>
+                                            <div class="step-content">
+                                                <h4>[Why] 시장의 흐름과 문제 제기</h4>
+                                                <input type="text" id="toc-ch1" value="평생 직장의 종말, 왜 지금 1인 브랜드인가?">
+                                            </div>
+                                        </div>
+                                        <div class="toc-step-item">
+                                            <span class="step-num">2장</span>
+                                            <div class="step-content">
+                                                <h4>[What] 차별화된 나의 전문성 정의</h4>
+                                                <input type="text" id="toc-ch2" value="남들과 다른 나만의 고유한 핵심 가치 발굴">
+                                            </div>
+                                        </div>
+                                        <div class="toc-step-item">
+                                            <span class="step-num">3장</span>
+                                            <div class="step-content">
+                                                <h4>[How - 1] 독자의 핵심 해결책 전개</h4>
+                                                <input type="text" id="toc-ch3" value="단기간에 끝내는 전략적 책 기획과 목차 설계">
+                                            </div>
+                                        </div>
+                                        <div class="toc-step-item">
+                                            <span class="step-num">4장</span>
+                                            <div class="step-content">
+                                                <h4>[How - 2] 지속 가능한 실전 글쓰기 비법</h4>
+                                                <input type="text" id="toc-ch4" value="하루 3꼭지씩 2주 만에 초고를 탈고하는 법">
+                                            </div>
+                                        </div>
+                                        <div class="toc-step-item">
+                                            <span class="step-num">5장</span>
+                                            <div class="step-content">
+                                                <h4>[Vision] 브랜딩을 활용한 사업 확장</h4>
+                                                <input type="text" id="toc-ch5" value="출간 후 강연, 컨설팅, 온라인 채널 다각화 전략">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="tool-output">
+                                    <div class="output-card">
+                                        <div class="output-header">
+                                            <span>MY TABLE OF CONTENTS</span>
+                                            <i class="fa-solid fa-book-open"></i>
+                                        </div>
+                                        <div class="output-body" id="toc-result">
+                                            <!-- Will be rendered via JS -->
+                                        </div>
+                                        <button class="copy-btn" id="copy-toc">
+                                            <i class="fa-regular fa-copy"></i> 목차 구성 전체 복사
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tab 3: Publisher Pitcher -->
+                        <div class="tab-pane" id="tab-pitch">
+                            <div class="tool-layout">
+                                <div class="tool-inputs">
+                                    <h3>출판사 컨택 자동 메일 작성기</h3>
+                                    <p class="tool-desc">원고 탈고 후 기획 출판을 위해 여러 편집부로 보낼 투고 제안 메일을 자동으로 양식화합니다.</p>
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label for="pitch-author">예비 작가 필명/이름</label>
+                                            <input type="text" id="pitch-author" placeholder="예: 홍길동">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="pitch-field">주요 전문 분야</label>
+                                            <input type="text" id="pitch-field" placeholder="예: 20년 차 HR 컨설팅">
+                                        </div>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="pitch-bookname">희망 도서명/주제</label>
+                                        <input type="text" id="pitch-bookname" placeholder="예: 은퇴 없는 프로 직장러의 5가지 브랜드 공식">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="pitch-target">핵심 타깃 독자</label>
+                                        <input type="text" id="pitch-target" placeholder="예: 은퇴 후 제2의 커리어를 찾는 중장년층 직장인">
+                                    </div>
+                                </div>
+                                <div class="tool-output">
+                                    <div class="output-card">
+                                        <div class="output-header">
+                                            <span>PITCH EMAIL PREVIEW</span>
+                                            <i class="fa-regular fa-envelope"></i>
+                                        </div>
+                                        <div class="output-body" id="pitch-result">
+                                            <!-- Rendered via JS -->
+                                        </div>
+                                        <button class="copy-btn" id="copy-pitch" disabled>
+                                            <i class="fa-regular fa-copy"></i> 이메일 양식 복사
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Curriculum Roadmap (Timeline) -->
+        <section id="curriculum" class="curriculum-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">ROADMAP</span>
+                    <h2 class="section-title">2주 만에 초고를 설계하는 <span class="text-gold">체계적인 여정</span></h2>
+                    <p class="section-subtitle">기획부터 원고 탈고, 퍼스널 브랜딩 마케팅 연계까지의 5단계 실전 커리큘럼</p>
+                </div>
+
+                <div class="curriculum-timeline">
+                    <!-- Week 1: Concept & Planning -->
+                    <div class="timeline-group">
+                        <div class="timeline-group-badge">1주 차: 전략적 기획 & 프레임 워크</div>
+                        
+                        <div class="timeline-item">
+                            <div class="timeline-dot"><i class="fa-solid fa-compass"></i></div>
+                            <div class="timeline-content">
+                                <span class="chapter-badge">1장</span>
+                                <h3>브랜드, 책 쓰기부터 시작하라</h3>
+                                <p>평생 직장이 사라진 시대에 '1인 브랜드'가 되어야 하는 필연적 배경을 짚어보고, 왜 글쓰기가 전문가의 정체성을 구축하는 가장 빠른 지름길인지 학습합니다.</p>
+                                <ul class="timeline-bullets">
+                                    <li>안전지대 밖으로 나오는 전문가 마인드셋</li>
+                                    <li>대체 불가능한 나만의 고유 키워드 추출법</li>
+                                    <li>단순한 이력을 넘어 스토리를 블렌딩(Blending)하는 기법</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-dot"><i class="fa-solid fa-chart-pie"></i></div>
+                            <div class="timeline-content">
+                                <span class="chapter-badge">2장</span>
+                                <h3>나는 이제 작가다: 타깃 & 콘셉트 타격</h3>
+                                <p>독자의 결핍과 통증을 찾아내고, 해당 고통을 명쾌하게 해결할 수 있는 나만의 세부 핵심 콘셉트와 타깃 독자 페르소나를 정밀 기획합니다.</p>
+                                <ul class="timeline-bullets">
+                                    <li>모두에게 팔리는 책은 없다: 마이크로 타깃팅 전략</li>
+                                    <li>경쟁 도서 분석을 통한 시장의 빈틈 및 USP 정의</li>
+                                    <li>소장 가치가 있는 핵심 도서 컨셉 설계 및 기획서 완성</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Week 2: Fast Drafting & Branding Launch -->
+                    <div class="timeline-group">
+                        <div class="timeline-group-badge">2주 차: 초고 집필 & 비즈니스 확장</div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-dot"><i class="fa-solid fa-feather-pointed"></i></div>
+                            <div class="timeline-content">
+                                <span class="chapter-badge">3장</span>
+                                <h3>초고 완성 비결: 하루 3꼭지의 기적</h3>
+                                <p>글쓰기 공포증을 극복하고 2주 만에 A4 70장~100장 분량의 책을 완성하는 초고 집필 프로세스를 온전히 내 것으로 만듭니다.</p>
+                                <ul class="timeline-bullets">
+                                    <li>분량이 두렵지 않은 '꼭지별 미니 글쓰기' 공식</li>
+                                    <li>포스트잇과 구조화를 활용한 막힘없는 전개 기법</li>
+                                    <li>퇴고는 나중에: 완벽함 대신 완성을 만드는 몰입 집필</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-dot"><i class="fa-solid fa-copy"></i></div>
+                            <div class="timeline-content">
+                                <span class="chapter-badge">4장</span>
+                                <h3>출판 프로세스와 원고 설득의 기술</h3>
+                                <p>완성된 원고의 설득력을 높이는 1차 셀프 퇴고 비법과 출판사가 먼저 계약을 원하게 만드는 매력적인 출간 기획안을 디자인합니다.</p>
+                                <ul class="timeline-bullets">
+                                    <li>독자의 몰입감을 지탱하는 3단 구조 퇴고법</li>
+                                    <li>기획 출판 및 자가 출판 채널 비교와 공략 가이드</li>
+                                    <li>출판사 편집부가 즉각 회신을 보내는 투고 전략</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-dot"><i class="fa-solid fa-rocket"></i></div>
+                            <div class="timeline-content">
+                                <span class="chapter-badge">5장</span>
+                                <h3>디지털 가문을 세우는 퍼스널 브랜딩</h3>
+                                <p>도서 출간 이후의 효과를 비즈니스로 전이하기 위해, 웹과 블로그 상단 노출, SNS 연계를 통해 독자를 수강생과 비즈니스 고객으로 전환합니다.</p>
+                                <ul class="timeline-bullets">
+                                    <li>검색 엔진 최적화(SEO)를 통한 키워드 점유법</li>
+                                    <li>강의 수주 및 비즈니스 의뢰율을 40% 이상 높이는 디지털 포트폴리오 연동</li>
+                                    <li>도서를 활용한 유료 멤버십 및 커뮤니티 팬덤 빌드</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mentor / Author Section -->
+        <section id="author" class="author-section">
+            <div class="container author-container">
+                <div class="author-visual">
+                    <div class="mentor-badge-badge">MAIN INSTRUCTOR</div>
+                    <div class="svg-placeholder-mentor">
+                        <!-- Premium Silhouette/Professional Mentor Illustration -->
+                        <svg viewBox="0 0 400 500" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#1b263b" />
+                                    <stop offset="100%" stop-color="#0d1b2a" />
+                                </linearGradient>
+                                <linearGradient id="glowGold" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" stop-color="#e0a96d" />
+                                    <stop offset="100%" stop-color="#aa7c11" />
+                                </linearGradient>
+                            </defs>
+                            <rect width="100%" height="100%" fill="url(#bgGrad)" rx="20"/>
+                            <!-- Background gold ring -->
+                            <circle cx="200" cy="220" r="120" fill="none" stroke="url(#glowGold)" stroke-width="2" opacity="0.3"/>
+                            <circle cx="200" cy="220" r="140" fill="none" stroke="url(#glowGold)" stroke-width="1" stroke-dasharray="10 5" opacity="0.2"/>
+                            <!-- Body silhouette representation -->
+                            <path d="M 100,500 C 100,380 150,330 200,330 C 250,330 300,380 300,500 Z" fill="#415a77"/>
+                            <!-- Head silhouette -->
+                            <circle cx="200" cy="250" r="50" fill="#778da9"/>
+                            <!-- Abstract Tie / Gold accessory line -->
+                            <line x1="200" y1="330" x2="200" y2="420" stroke="url(#glowGold)" stroke-width="4"/>
+                            <!-- Text/Logo Overlay -->
+                            <rect x="130" y="440" width="140" height="30" rx="15" fill="#0d1b2a" stroke="url(#glowGold)" stroke-width="1.5"/>
+                            <text x="200" y="460" text-anchor="middle" fill="#e0a96d" font-family="'Noto Sans KR'" font-size="12" font-weight="bold" letter-spacing="1">BRANDING MASTER</text>
+                        </svg>
+                    </div>
+                </div>
+                <div class="author-info">
+                    <span class="author-subtitle">퍼스널 브랜딩 마스터 & 멘토</span>
+                    <h2 class="author-title">글을 무기로 시장의<br><span class="text-gold">판도를 바꾸는 전략가</span></h2>
+                    <p class="author-bio-text">
+                        기업 브랜딩 전문가이자 누적 15권의 책을 직접 기획·집필한 업계 탑 클래스 출판 마스터. 
+                        단순히 글 잘 쓰는 작가를 양성하는 것이 아닌, <strong>'비즈니스 무기로서의 책 쓰기'</strong>를 모토로 삼고 있습니다. 
+                        대기업 및 정부기관 공무원을 대상으로 500회 이상의 1인 브랜딩 특강을 성료하였으며, 
+                        글쓰기 초보부터 4050 화이트칼라 전문가까지 수백 명의 직장인을 실제 출간 작가로 변모시킨 이력을 가지고 있습니다.
+                    </p>
+                    <div class="author-accomplishments">
+                        <div class="acc-card">
+                            <span class="acc-icon"><i class="fa-solid fa-book"></i></span>
+                            <div>
+                                <h4>15권 이상의 도서 집필</h4>
+                                <p>마케팅, 자기계발 분야 다수의 베스트셀러 출간 기획 참여</p>
+                            </div>
+                        </div>
+                        <div class="acc-card">
+                            <span class="acc-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+                            <div>
+                                <h4>500+회 기업 강연 달성</h4>
+                                <p>퍼스널 브랜딩 및 1인 기업 독립을 위한 실천 로드맵 지도</p>
+                            </div>
+                        </div>
+                        <div class="acc-card">
+                            <span class="acc-icon"><i class="fa-solid fa-user-group"></i></span>
+                            <div>
+                                <h4>수강생 누적 300+명 출간</h4>
+                                <p>기획 출판 및 계약 연계를 통한 작가 커리어 전환 지원</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Student Portfolio & Testimonial Carousel -->
+        <section id="reviews" class="reviews-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">SOCIAL PROOF</span>
+                    <h2 class="section-title">수강생의 결과물이 <span class="text-gold">신뢰를 증명합니다</span></h2>
+                    <p class="section-subtitle">마스터 클래스를 거친 선배 작가들의 생생한 후기와 출간 포트폴리오</p>
+                </div>
+
+                <!-- Digital Portfolio Carousel -->
+                <div class="carousel-container">
+                    <div class="carousel-track-wrapper">
+                        <div class="carousel-track" id="carousel-track">
+                            <!-- Slide 1 -->
+                            <div class="carousel-slide">
+                                <div class="student-book-card">
+                                    <div class="book-cover-mockup cover-color-1">
+                                        <h4>HR MANAGER'S<br>SURVIVAL</h4>
+                                        <p>인사팀장의 은퇴 없는 생존 기술</p>
+                                    </div>
+                                    <div class="student-review-content">
+                                        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                                        <blockquote>"20년 넘게 인사 부서에 있었지만, 제 이름으로 된 결과물이 없었습니다. 2주 동안 배운 템플릿에 스토리를 채워 넣었더니 출판사 세 곳에서 계약 제안을 받았습니다!"</blockquote>
+                                        <cite>- 정OO 작가 (HR 전문가, 출간 이후 대학 강의 출강)</cite>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Slide 2 -->
+                            <div class="carousel-slide">
+                                <div class="student-book-card">
+                                    <div class="book-cover-mockup cover-color-2">
+                                        <h4>DESIGNER'S<br>BRAND SYSTEM</h4>
+                                        <p>경험을 설계하는 디자이너</p>
+                                    </div>
+                                    <div class="student-review-content">
+                                        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                                        <blockquote>"단순한 외주 디자이너에서 벗어나 컨설턴트가 되고 싶어 수강했습니다. 책을 낸 이후로 단가가 다른 프리미엄 브랜딩 컨설팅 의뢰가 밀려들고 있습니다."</blockquote>
+                                        <cite>- 김OO 작가 (브랜드 디자이너, 컨설팅 에이전시 창업)</cite>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Slide 3 -->
+                            <div class="carousel-slide">
+                                <div class="student-book-card">
+                                    <div class="book-cover-mockup cover-color-3">
+                                        <h4>MARKETER'S<br>COPYWRITING</h4>
+                                        <p>마케터의 퍼스널 라이팅 공식</p>
+                                    </div>
+                                    <div class="student-review-content">
+                                        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                                        <blockquote>"어려운 작법 대신 '꼭지별 글쓰기 프레임' 덕분에 2주 동안 하루 2시간씩 써서 원고를 마칠 수 있었습니다. 인생 최고의 선택이었습니다."</blockquote>
+                                        <cite>- 이OO 작가 (프리랜서 마케터, 온라인 강의 론칭)</cite>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Carousel Nav buttons -->
+                    <button class="carousel-btn prev-btn" id="carousel-prev" aria-label="이전 슬라이드"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="carousel-btn next-btn" id="carousel-next" aria-label="다음 슬라이드"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Course Apply Form & FAQ -->
+        <section id="apply" class="apply-section">
+            <div class="container apply-grid">
+                <!-- Apply Form Column -->
+                <div class="apply-form-container">
+                    <div class="apply-badge-wrap">
+                        <span class="apply-badge">60% EARLY BIRD SPECIAL OFFER</span>
+                    </div>
+                    <h2>마스터 클래스 수강 신청</h2>
+                    <p class="apply-sub">본 클래스는 소수정예 밀착 멘토링으로 조기 마감될 수 있습니다.</p>
+                    
+                    <div class="price-box">
+                        <div class="price-old">₩1,200,000</div>
+                        <div class="price-new">₩490,000 <span class="price-vat">(VAT 포함)</span></div>
+                        <p class="price-perks"><i class="fa-solid fa-circle-check"></i> 대표 마스터의 초고 1:1 대면 피드백 1회 포함</p>
+                        <p class="price-perks"><i class="fa-solid fa-circle-check"></i> 출판사 투고용 리스트 50곳 공유</p>
+                    </div>
+
+                    <form id="course-form" class="course-form">
+                        <div class="form-group-flex">
+                            <div class="form-group">
+                                <label for="user-name">성함 *</label>
+                                <input type="text" id="user-name" required placeholder="이름을 입력하세요">
+                            </div>
+                            <div class="form-group">
+                                <label for="user-phone">연락처 *</label>
+                                <input type="tel" id="user-phone" required placeholder="010-0000-0000">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="user-email">이메일 주소 *</label>
+                            <input type="email" id="user-email" required placeholder="example@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="user-field">희망 브랜딩/책 분야</label>
+                            <select id="user-field">
+                                <option value="business">경영 / 리더십 / 은퇴준비</option>
+                                <option value="essay">직장 생활 / 힐링 에세이</option>
+                                <option value="marketing">마케팅 / 세일즈 / 기획</option>
+                                <option value="it">IT / 전문 기술 / 디자인</option>
+                                <option value="other">기타 전문직 포트폴리오</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="user-message">강사에게 남길 말 (현재 직무 및 고민 등)</label>
+                            <textarea id="user-message" rows="3" placeholder="간단히 기재해주시면 사전 진단에 도움이 됩니다."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-gold btn-full">얼리버드 혜택으로 신청 완료하기</button>
+                    </form>
+                </div>
+
+                <!-- FAQ Column -->
+                <div class="apply-faq-container">
+                    <span class="faq-tag">HELP CENTER</span>
+                    <h2>자주 묻는 질문 (FAQ)</h2>
+                    <p class="faq-desc">마스터 클래스 신청과 관련하여 가장 많이 하시는 문의입니다.</p>
+
+                    <div class="faq-list">
+                        <!-- Q1 -->
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                <span>정말 글쓰기 초보인데 2주 만에 완성이 가능한가요?</span>
+                                <i class="fa-solid fa-chevron-down"></i>
+                            </button>
+                            <div class="faq-answer">
+                                <p>네, 가능합니다. 대다수의 수강생이 책을 한 번도 써보지 않은 직장인이었습니다. 본 코스는 고도의 문학적 글쓰기가 아닌, 독자의 결핍을 해결하는 실용적인 글쓰기 프레임워크를 기반으로 합니다. 제시해 드리는 템플릿에 본인의 경험 지식을 대입하면 2주 만에 초고 골격이 완벽하게 짜여집니다.</p>
+                            </div>
+                        </div>
+                        <!-- Q2 -->
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                <span>기획 출판을 하고 싶은데 계약까지 지원되나요?</span>
+                                <i class="fa-solid fa-chevron-down"></i>
+                            </button>
+                            <div class="faq-answer">
+                                <p>마스터 클래스 과정 내에 '출판사 공략 및 기획 투고안 작성 세션'이 포함되어 있습니다. 작성하신 원고 수준에 부합하는 국내 주요 출판사 50곳의 실제 투고 연락망 리스트를 제공해 드리며, 계약 성사 확률을 크게 높이는 기획 메일 피드백을 밀착 지원합니다.</p>
+                            </div>
+                        </div>
+                        <!-- Q3 -->
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                <span>오프라인 수업인가요, 온라인 수업인가요?</span>
+                                <i class="fa-solid fa-chevron-down"></i>
+                            </button>
+                            <div class="faq-answer">
+                                <p>실시간 라이브 온라인 줌(Zoom) 강연 4회와 실천 피드백으로 구성되어 있습니다. 이와 함께 마스터와의 개별 1:1 비대면 상세 피드백(1회)이 진행되어 바쁜 직장인들도 시간과 장소에 구애받지 않고 참여하실 수 있습니다.</p>
+                            </div>
+                        </div>
+                        <!-- Q4 -->
+                        <div class="faq-item">
+                            <button class="faq-question">
+                                <span>출간 이후 브랜딩 연계는 어떻게 돕나요?</span>
+                                <i class="fa-solid fa-chevron-down"></i>
+                            </button>
+                            <div class="faq-answer">
+                                <p>책이 출간되면 책의 권위를 바탕으로 블로그 상단 노출 전략, 브랜딩 페이지 개설법, 강의 플랫폼 제안 노하우를 제공합니다. 이를 통해 단순히 인세 소득에 그치는 것이 아니라 강연, 컨설팅, 고단가 비즈니스 계약으로 신속히 확장될 수 있는 로드맵을 설계해 드립니다.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-info">
+                <h3><span class="text-gold">AUTHOR</span> BRANDING</h3>
+                <p>작가 브랜딩 마스터 클래스는 당신의 전문성을 바탕으로 1인 브랜드 권위를 세우는 프리미엄 교육 프로그램입니다.</p>
+                <p class="contact-email"><i class="fa-regular fa-envelope"></i> 문의처: digital_author@company.com</p>
+            </div>
+            <div class="footer-links">
+                <h4>QUICK MENU</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#interactive-tools">Interactive Tools</a></li>
+                    <li><a href="#curriculum">Curriculum</a></li>
+                    <li><a href="#author">Mentor</a></li>
+                    <li><a href="#reviews">Portfolio</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Author Branding Masterclass. All rights reserved. | Branding Strategy Team</p>
+        </div>
+    </footer>
+
+    <!-- Exit Intent / Retargeting Modal -->
+    <div class="modal-overlay" id="exit-modal">
+        <div class="modal-card">
+            <button class="modal-close" id="modal-close-btn" aria-label="팝업 닫기"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-grid">
+                <div class="modal-visual">
+                    <div class="pdf-mockup">
+                        <div class="pdf-tag">E-BOOK</div>
+                        <h3>2주 초고<br>완성<br><span class="text-gold">핵심 가이드</span></h3>
+                        <p class="pdf-pages">총 30페이지 분량 요약본</p>
+                    </div>
+                </div>
+                <div class="modal-content">
+                    <span class="modal-tag">SPECIAL FREE GIFT</span>
+                    <h2>이대로 떠나기 아쉬운가요?</h2>
+                    <p class="modal-desc">
+                        마스터 클래스의 핵심 노하우이자 실제 도서의 '2주 초고 탈고 기법'이 담긴 <strong>핵심 요약 가이드북 PDF</strong>를 이메일로 즉시 받아보세요.
+                    </p>
+                    <form id="modal-form" class="modal-form">
+                        <input type="email" id="modal-email" required placeholder="자료를 받으실 이메일 입력">
+                        <button type="submit" class="btn btn-gold btn-full">무료 가이드북 PDF 즉시 받기</button>
+                    </form>
+                    <p class="modal-disclaimer">* 입력하신 이메일은 가이드북 발송 이외의 마케팅 용도로 임의 사용되지 않습니다.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification for copies / submissions -->
+    <div class="toast" id="toast">복사되었습니다!</div>
+
+    <!-- Scripts -->
+    <script src="app.js"></script>
+</body>
+</html>
